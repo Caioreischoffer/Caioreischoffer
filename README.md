@@ -79,6 +79,7 @@ Hi! I'm **Caio Reischoffer**, a **creative developer** from Araruama, Rio de Jan
 <div align="center">
 
 <a href="https://www.linkedin.com/in/caio-reischoffer-8105483b1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTUgMi44YTIuMiAyLjIgMCAxIDEgMCA0LjRhMi4yIDIuMiAwIDAgMSAwLTQuNHpNMyA5aDQuMnYxMkgzek05LjUgOWg0djEuOGMuOC0xLjMgMi4yLTIuMiA0LTIuMmMzIDAgNC4yIDIgNC4yIDUuMlYyMWgtNC4ydi02LjRjMC0xLjYtLjYtMi42LTItMi42cy0yIDEtMiAyLjZWMjFIOS41eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
+<a href="mailto:ace.devcbr@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://github.com/Caioreischoffer"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
