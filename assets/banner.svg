@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1d21"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3f45"/>
+      <stop offset="1" stop-color="#16191d"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a6068"/>
+      <stop offset="1" stop-color="#1c2025"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#sky)"/>
+  <!-- faint grid, a nod to code -->
+  <g stroke="#ffffff" stroke-opacity=".035">
+    <path d="M0 40H1280M0 80H1280M0 120H1280M0 160H1280"/>
+    <path d="M160 0V200M320 0V200M480 0V200M640 0V200M800 0V200M960 0V200M1120 0V200"/>
+  </g>
+  <path d="M0 230 C180 190 320 215 480 200 S820 160 980 185 S1180 210 1280 190 V320 H0Z" fill="url(#hill1)"/>
+  <path d="M0 270 C200 240 380 262 560 250 S900 225 1080 245 S1220 262 1280 255 V320 H0Z" fill="url(#hill2)"/>
+  <path d="M0 300 C240 285 480 296 700 290 S1060 280 1280 292 V320 H0Z" fill="#0d1117"/>
+  <!-- a winding path through the hills -->
+  <path d="M700 320 C690 300 720 290 690 276 S650 258 676 246 S706 232 688 222" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  <text x="640" y="104" text-anchor="middle" fill="#ffffff" font-family="'Courier New',monospace" font-size="54" font-weight="700" letter-spacing="2">Caio Reischoffer</text>
+  <text x="640" y="146" text-anchor="middle" fill="#c9d1d9" font-family="'Courier New',monospace" font-size="20" letter-spacing="3">AI ENGINEERING · FORWARD DEPLOYED ENGINEERING</text>
+  <text x="640" y="178" text-anchor="middle" fill="#8b949e" font-family="'Courier New',monospace" font-size="18">&lt;/&gt;</text>
+</svg>

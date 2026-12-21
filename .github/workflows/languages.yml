@@ -1,0 +1,33 @@
+name: Update language chart
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # every day at 03:17 in Brasília
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+  push:
+    paths:
+      - scripts/generate-languages.mjs
+
+permissions:
+  contents: write
+
+jobs:
+  chart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generate assets/languages.svg
+        run: node scripts/generate-languages.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+      - name: Commit the chart if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/languages.svg
+          git diff --cached --quiet || git commit -m "chore: update language chart"
+          git push
